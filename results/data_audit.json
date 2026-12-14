@@ -1,0 +1,30 @@
+{
+  "source_counts": {
+    "train": 256,
+    "val": 85,
+    "test": 85
+  },
+  "duplicates_removed": [],
+  "paired_verified": 426,
+  "skipped_for_background": [
+    [
+      "train",
+      "Misc_40",
+      "no mask-free 64px crop after dilation"
+    ],
+    [
+      "test",
+      "Misc_111",
+      "image/mask dimension mismatch"
+    ]
+  ],
+  "background_sources_used": {
+    "train": 255,
+    "val": 85,
+    "test": 85
+  },
+  "target_mask_dilation_px": 14,
+  "cross_split_hash_overlap": 0,
+  "sequence_ids_available": false,
+  "note": "Official source image split; exact duplicates removed. Sequence-level correlation cannot be excluded."
+}

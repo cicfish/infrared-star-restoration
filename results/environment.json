@@ -1,0 +1,10 @@
+{
+  "python": "3.11.15",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "numpy": "2.4.4",
+  "seed": 20261213,
+  "deterministic_cudnn": true,
+  "threads": 4
+}

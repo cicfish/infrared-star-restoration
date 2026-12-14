@@ -1,0 +1,9 @@
+numpy==2.4.4
+scipy==1.17.1
+torch==2.6.0
+opencv-python==5.0.0.93
+scikit-image==0.26.0
+matplotlib==3.11.1
+
+astropy==7.2.0
+requests>=2.31

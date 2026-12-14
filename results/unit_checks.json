@@ -1,0 +1,13 @@
+{
+  "identity_max_abs": 2.384185791015625e-07,
+  "offcentre_peak": [
+    23,
+    39
+  ],
+  "edge_flux": 0.9999999403953552,
+  "pixel_integration_flux": 999.6056518554688,
+  "centroid_error_px": 0.00025882735373925126,
+  "backward_finite": true,
+  "blank_initial_peak": 0.0,
+  "boundary": "circular FFT; 18px scene guard; edges explicitly excluded"
+}

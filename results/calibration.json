@@ -1,0 +1,10 @@
+{
+  "dark_frames": 32,
+  "flat_frames": 32,
+  "flat_e": 600,
+  "validation_frames": 16,
+  "bias_rmse_adu": 0.5352199875006168,
+  "gain_rmse": 0.007279600607684874,
+  "before_flat_spatial_rmse_e": 27.944621482124695,
+  "after_flat_spatial_rmse_e": 7.3605209362007145
+}

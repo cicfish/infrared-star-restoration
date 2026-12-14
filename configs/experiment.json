@@ -1,0 +1,21 @@
+{
+  "seed": 20261213,
+  "size": 64,
+  "oversampling": 4,
+  "train_n": 3072,
+  "val_n": 384,
+  "test_per_condition": 24,
+  "epochs": 14,
+  "batch_size": 48,
+  "learning_rate": 0.001,
+  "unroll_steps": 4,
+  "channels": 16,
+  "noise_e": [1, 3, 6],
+  "exposures": [0.5, 1, 2],
+  "defocus_waves": [0.12, 0.22, 0.32],
+  "astigmatism_waves": [0.06, 0.12, 0.18],
+  "flux_e": [350, 3000],
+  "ec_windows": [3, 5, 17],
+  "match_radius_px": 2.5,
+  "description": "SIRST backgrounds + independently simulated photon/read noise; coarse-grid physics with 4x pixel-integrated targets; single training seed, five equal-budget loss variants"
+}

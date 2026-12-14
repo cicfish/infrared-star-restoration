@@ -1,0 +1,71 @@
+{
+  "primary_ec_delta": 0.4683791718905409,
+  "cluster_bootstrap95": [
+    0.42363291154249916,
+    0.5153605566720828
+  ],
+  "unique_isolated_fields": 32,
+  "paired_primary_n": 855,
+  "paired_primary": {
+    "observed": 0.386278146653496,
+    "full": 0.8528038366496214
+  },
+  "uncertainty_note": "Scene-field cluster bootstrap, 5000 draws; not training-seed or independent-source-population uncertainty.",
+  "debiased_paired_n": 604,
+  "debiased_paired_mean": {
+    "observed": 0.7774145857140888,
+    "full": 0.8542304803054259
+  },
+  "debiased_invalid": {
+    "observed": 249,
+    "smooth": 104,
+    "wiener": 217,
+    "rl": 366,
+    "recon": 18,
+    "no_ec": 15,
+    "no_cent": 11,
+    "no_fp": 14,
+    "full": 14,
+    "full_true": 14,
+    "full_mismatch": 17,
+    "full_uncalibrated": 25
+  },
+  "jitter": {
+    "full": {
+      "groups": 23,
+      "mean_radial_std": 0.101367661672079
+    },
+    "observed": {
+      "groups": 21,
+      "mean_radial_std": 0.1612887860345897
+    },
+    "recon": {
+      "groups": 23,
+      "mean_radial_std": 0.10179535205375552
+    },
+    "rl": {
+      "groups": 23,
+      "mean_radial_std": 0.15609263169817775
+    },
+    "smooth": {
+      "groups": 23,
+      "mean_radial_std": 0.17777453773150143
+    },
+    "wiener": {
+      "groups": 23,
+      "mean_radial_std": 0.15018353259060008
+    }
+  },
+  "paired_jitter_groups": 21,
+  "paired_jitter": {
+    "observed": 0.1612887860345897,
+    "full": 0.07934796292025414
+  },
+  "paired_frame_count": 261,
+  "paired_frame_groups": 24,
+  "paired_frame_jitter": {
+    "observed": 0.2201028669232937,
+    "full": 0.10175665030298857
+  },
+  "sensitivity_protocol": "Added after initial test inspection to audit residual half-wave noise bias. Original locked EC retained; no retraining or tuning from test outcomes."
+}

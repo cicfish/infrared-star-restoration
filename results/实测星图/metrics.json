@@ -1,0 +1,32 @@
+{
+  "device": "cuda",
+  "psf_count": 42,
+  "scale": 9.10811574763908,
+  "num": 573,
+  "isolated": 185,
+  "paired": 185,
+  "matches": [
+    573,
+    573,
+    573
+  ],
+  "lost": 0,
+  "gained": 0,
+  "observed_err": 0.09380724885599354,
+  "full_err": 0.1043823787779231,
+  "ec_obs": 0.43559443950653076,
+  "ec_full": 0.7189832329750061,
+  "files": {
+    "data\\2mass\\ji0120021.fits.gz": "a1b3bcaa90b22512b6d67ef2608a8fcf4b5ca550f18548588b9191a7c04e2282",
+    "data\\2mass\\psc.tbl": "41332cd853cba7fea5df5588692b25b0c3a8a83bf8e2482b8c7be3fd825cf05b",
+    "weights\\full.pt": "dfa54fccfc0ef8c9993eace563e346c4945e9fcdc78e2f19f6232f4c6d04e3b4"
+  },
+  "faint": {
+    "n": 144,
+    "before": 144,
+    "after": 144,
+    "lost": 0,
+    "gained": 0
+  },
+  "faint_limit": 14.781
+}

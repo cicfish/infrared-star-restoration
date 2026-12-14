@@ -1,0 +1,19 @@
+{
+  "noise_validation_max_relative_error": 0.008421825587575205,
+  "real_crops": 85,
+  "real_metrics": {
+    "observed": {
+      "crop_hit_rate": 0.9411764705882353,
+      "off_mask_peaks_per_crop": 9.929411764705883
+    },
+    "smooth": {
+      "crop_hit_rate": 0.9411764705882353,
+      "off_mask_peaks_per_crop": 4.247058823529412
+    },
+    "full": {
+      "crop_hit_rate": 0.9529411764705882,
+      "off_mask_peaks_per_crop": 0.6
+    }
+  },
+  "limitations": "Real SIRST labels are target support only. Synthetic fallback PSF has no real calibration. Mask-centered crops are a conditional auxiliary check, not full-image detection or recovery truth."
+}
